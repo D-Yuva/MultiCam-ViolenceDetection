@@ -1,0 +1,105 @@
+{
+    "cameras": [
+        {
+            "id": "cam-01",
+            "zone": "Entrance_Gate",
+            "lat": 12.9700,
+            "lng": 77.5900,
+            "source": "/Users/yuva/development/violenceDetection/CameraTest/Camera1.mp4",
+            "status": "active"
+        },
+        {
+            "id": "cam-02",
+            "zone": "Parking_Lot_A",
+            "lat": 12.9730,
+            "lng": 77.5900,
+            "source": "/Users/yuva/development/violenceDetection/CameraTest/Camera2.mp4",
+            "status": "standby"
+        },
+        {
+            "id": "cam-03",
+            "zone": "Main_Hallway",
+            "lat": 12.9760,
+            "lng": 77.5900,
+            "source": "/Users/yuva/development/violenceDetection/CameraTest/Camera3.mp4",
+            "status": "standby"
+        },
+        {
+            "id": "cam-04",
+            "zone": "Back_Alley",
+            "lat": 12.9790,
+            "lng": 77.5900,
+            "source": "/Users/yuva/development/violenceDetection/CameraTest/Camera4.mp4",
+            "status": "standby"
+        },
+        {
+            "id": "cam-05",
+            "zone": "Far_Outpost",
+            "lat": 12.9690,
+            "lng": 77.5900,
+            "source": "/Users/yuva/development/violenceDetection/CameraTest/Camera5.mp4",
+            "status": "standby"
+        },
+        {
+            "id": "cam-06",
+            "zone": "Side_Entrance",
+            "lat": 12.9000,
+            "lng": 77.5910,
+            "source": "/Users/yuva/development/violenceDetection/CameraTest/Camera6.mp4",
+            "status": "standby"
+        },
+        {
+            "id": "cam-07",
+            "zone": "Basement_Level",
+            "lat": 12.9735,
+            "lng": 77.5920,
+            "source": "/Users/yuva/development/violenceDetection/CameraTest/Camera7.mp4",
+            "status": "standby"
+        }
+    ],
+    "graph": {
+        "cam-01": [
+            "cam-02",
+            "cam-05"
+        ],
+        "cam-02": [
+            "cam-03",
+            "cam-07"
+        ],
+        "cam-03": [
+            "cam-04"
+        ],
+        "cam-05": [
+            "cam-06"
+        ],
+        "cam-04": [],
+        "cam-06": [],
+        "cam-07": []
+    },
+    "travel_times": {
+        "cam-01_cam-02": {
+            "min": 0,
+            "max": 60
+        },
+        "cam-01_cam-05": {
+            "min": 0,
+            "max": 120
+        },
+        "cam-02_cam-03": {
+            "min": 0,
+            "max": 40
+        },
+        "cam-02_cam-07": {
+            "min": 0,
+            "max": 300
+        },
+        "cam-03_cam-04": {
+            "min": 0,
+            "max": 30
+        },
+        "cam-05_cam-06": {
+            "min": 0,
+            "max": 600
+        }
+    }
+}
